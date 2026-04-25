@@ -1,0 +1,178 @@
+/* Global */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6fb;
+}
+
+.container {
+  padding: 24px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+h1, h2 {
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+/* Filters */
+.filters {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+.filters input {
+  padding: 10px;
+  height: 42px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  min-width: 160px;
+}
+
+/* MAIN COLLEGE GRID (IMPORTANT FIX) */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 20px;
+  align-items: stretch;
+}
+
+/* Card */
+.card {
+  background: white;
+  padding: 18px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+/* ========================= */
+/* COMPARE SECTION FIXED */
+/* ========================= */
+
+.compare-section {
+  margin-top: 50px;
+}
+
+/* Centered wrapper */
+.compare-wrapper {
+  max-width: 700px;
+  margin: auto;
+}
+
+/* Inputs + Button aligned */
+.compare-input {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* Input box */
+.input-box {
+  position: relative;
+}
+
+.input-box input {
+  height: 42px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  width: 200px;
+}
+
+/* Dropdown */
+.dropdown {
+  position: absolute;
+  top: 44px;
+  left: 0;
+  width: 100%;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  max-height: 160px;
+  overflow-y: auto;
+  z-index: 100;
+}
+
+.dropdown div {
+  padding: 10px;
+  cursor: pointer;
+}
+
+.dropdown div:hover {
+  background: #f0f0f0;
+}
+
+/* Button (perfect alignment) */
+button {
+  height: 42px;
+  padding: 0 20px;
+  border: none;
+  border-radius: 8px;
+  background: #007bff;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+/* Error */
+.error {
+  text-align: center;
+  color: red;
+  margin-top: 10px;
+}
+
+/* ========================= */
+/* COMPARE CARDS FIX */
+/* ========================= */
+
+.compare-cards {
+  margin-top: 30px;
+
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Highlight */
+.highlight {
+  border: 2px solid green;
+}
+
+/* ========================= */
+/* Responsive */
+/* ========================= */
+
+@media (max-width: 768px) {
+  .compare-input {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .input-box input {
+    width: 100%;
+  }
+
+  button {
+    width: 100%;
+  }
+}
